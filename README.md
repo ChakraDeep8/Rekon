@@ -2,6 +2,22 @@
 
 Rekon is a local expense-claim application for recording business expenses, reviewing previous claims and printing a statement or saving it as a PDF. It supports travel and non-travel claims.
 
+## Screenshots
+
+The screenshots use fictional sample data
+
+### Claim workspace
+
+Create an expense claim, review its breakdown and search previous records
+
+![Rekon claim workspace showing sample employee details, an expense breakdown and saved-record search](docs/screenshots/claim-workspace.jpg)
+
+### Claim preview
+
+Preview a saved claim and its payer totals without changing the current form
+
+![Rekon preview of a sample claim with payer totals](docs/screenshots/claim-preview.jpg)
+
 ## Features
 
 - Record employee details, claim type, submission date and optional travel details
